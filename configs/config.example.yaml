@@ -1,0 +1,12 @@
+project:
+  name: airguard-ai
+  random_state: 42
+
+data:
+  target_column: AQI_Bucket
+  raw_path: data/raw/city_day.csv
+  cleaned_path: data/processed/cleaned_city_day.csv
+  features_path: data/processed/features.csv
+
+model:
+  path: models/airguard_random_forest_pipeline.joblib

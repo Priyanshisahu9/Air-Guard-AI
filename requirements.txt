@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+joblib
+pyyaml
+pytest
+mlflow
+streamlit
+plotly
